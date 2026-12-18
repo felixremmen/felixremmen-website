@@ -111,6 +111,14 @@ const PROJEKTE = [
     software: "Nano Banana Pro, Seedream 5.5, Seedance 2.5, Adobe Premiere Pro",
     youtubeId: "https://youtube.com/shorts/9upkWiIzvMI?feature=share",
     thumb: "assets/img/valensina-backyard-ultra.jpg",
+    sheets: [
+      {
+        titel: "Character Sheet — Läufer",
+        bild: "assets/img/character-sheet-laeufer.jpg",
+        text: "Visuelle Referenz für den Läufer: Front-, Seiten- und Rückansicht sowie Mimik-Studien. So bleibt die Figur über alle Szenen des Spots hinweg konsistent.",
+        breit: true,
+      },
+    ],
   },
   {
     id: "steinhof-sauna",
