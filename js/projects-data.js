@@ -29,6 +29,19 @@ const KATEGORIEN = {
 
 const PROJEKTE = [
   {
+    id: "nike-p6000",
+    titel: "Nike P-6000",
+    kategorie: "social",
+    jahr: 2026,
+    kunde: "Spec Work — eigenes Konzept",
+    rolle: "Konzept, KI-Generierung, Schnitt",
+    beschreibung:
+      "Ein komplett KI-generiertes Produktvideo. Die Hook: Der Sneaker fliegt aus dem Regal direkt auf die Person zu. Danach geht es in eine stilisierte Produktwelt mit warmem Studiolicht, Makrodetails vom Schuh und einer Explosionsansicht. Am Ende schneidet das Video zurück in den Store und ist so loopbar, also gemacht für Social Media. Eine Spec-Kampagne, nur ohne Dreh.",
+    software: "Adobe After Effects, Nano Banana Pro, Kling 3.0",
+    youtubeId: "https://youtube.com/shorts/fSBesBzXtzU?feature=share",
+    thumb: "assets/img/nike-p6000.jpg",
+  },
+  {
     id: "rotten-angel-tattoo",
     titel: "Rotten Angel Tattoo",
     kategorie: "imagefilm",
@@ -42,49 +55,6 @@ const PROJEKTE = [
     software: "Adobe Premiere Pro, After Effects",
     youtubeId: "https://youtu.be/9XEMB-nS2Qg",
     thumb: "assets/img/rotten-angel-tattoo.jpg",
-  },
-  {
-    id: "blossomwork",
-    titel: "Blossomwork",
-    kategorie: "imagefilm",
-    jahr: 2026,
-    ort: "Böblingen",
-    kunde: "Blossomworks",
-    rolle: "Kamera, Schnitt, Sounddesign, Animation",
-    beschreibung:
-      "Industrie-Cinematografie für Blossomworks: die Herstellung von Spezialbauteilen, erzählt über detailreiche Nahaufnahmen und dynamische Kamerabewegungen. Ziel war, technische Präzision und handwerkliche Prozesse ästhetisch erlebbar zu machen.",
-    equipment: "Blackmagic Pocket Cinema 6K",
-    software: "Adobe Premiere Pro, After Effects",
-    youtubeId: "https://youtu.be/pC5SkPwXZzk",
-    thumb: "assets/img/blossomwork.jpg",
-  },
-  {
-    id: "aposto-restaurant",
-    titel: "Aposto Restaurant",
-    kategorie: "imagefilm",
-    jahr: 2026,
-    ort: "Wuppertal",
-    kunde: "Aposto Restaurant",
-    rolle: "Konzeption, Kamera, Schnitt, Postproduktion, Sounddesign",
-    beschreibung:
-      "Social-Media-Content aus einer modernen Restaurantküche: schnelle Schnitte, präzise Kamerabewegungen und cleane Kompositionen verdichten die Zubereitung — Geschwindigkeit, Frische und Professionalität im zeitgemäßen Kurzformat.",
-    equipment: "Blackmagic Pocket Cinema 6K",
-    software: "Adobe Premiere Pro, After Effects",
-    youtubeId: "https://youtube.com/shorts/VzReXujgjhk?feature=share",
-    thumb: "assets/img/aposto-restaurant.jpg",
-  },
-  {
-    id: "nike-p6000",
-    titel: "Nike P-6000",
-    kategorie: "social",
-    jahr: 2026,
-    kunde: "Spec Work — eigenes Konzept",
-    rolle: "Konzept, KI-Generierung, Schnitt",
-    beschreibung:
-      "Ein komplett KI-generiertes Produktvideo. Die Hook: Der Sneaker fliegt aus dem Regal direkt auf die Person zu. Danach geht es in eine stilisierte Produktwelt mit warmem Studiolicht, Makrodetails vom Schuh und einer Explosionsansicht. Am Ende schneidet das Video zurück in den Store und ist so loopbar, also gemacht für Social Media. Eine Spec-Kampagne, nur ohne Dreh.",
-    software: "Adobe After Effects, Nano Banana Pro, Kling 3.0",
-    youtubeId: "https://youtube.com/shorts/fSBesBzXtzU?feature=share",
-    thumb: "assets/img/nike-p6000.jpg",
   },
   {
     id: "valensina-spor-reload",
@@ -121,6 +91,21 @@ const PROJEKTE = [
     ],
   },
   {
+    id: "blossomwork",
+    titel: "Blossomwork",
+    kategorie: "imagefilm",
+    jahr: 2026,
+    ort: "Böblingen",
+    kunde: "Blossomworks",
+    rolle: "Kamera, Schnitt, Sounddesign, Animation",
+    beschreibung:
+      "Industrie-Cinematografie für Blossomworks: die Herstellung von Spezialbauteilen, erzählt über detailreiche Nahaufnahmen und dynamische Kamerabewegungen. Ziel war, technische Präzision und handwerkliche Prozesse ästhetisch erlebbar zu machen.",
+    equipment: "Blackmagic Pocket Cinema 6K",
+    software: "Adobe Premiere Pro, After Effects",
+    youtubeId: "https://youtu.be/pC5SkPwXZzk",
+    thumb: "assets/img/blossomwork.jpg",
+  },
+  {
     id: "steinhof-sauna",
     titel: "Steinhof Sauna",
     kategorie: "social",
@@ -134,6 +119,21 @@ const PROJEKTE = [
     software: "Adobe Premiere Pro, After Effects",
     youtubeId: "https://youtube.com/shorts/gacOGSQdC6U?feature=share",
     thumb: "assets/img/steinhof-sauna.jpg",
+  },
+  {
+    id: "aposto-restaurant",
+    titel: "Aposto Restaurant",
+    kategorie: "imagefilm",
+    jahr: 2026,
+    ort: "Wuppertal",
+    kunde: "Aposto Restaurant",
+    rolle: "Konzeption, Kamera, Schnitt, Postproduktion, Sounddesign",
+    beschreibung:
+      "Social-Media-Content aus einer modernen Restaurantküche: schnelle Schnitte, präzise Kamerabewegungen und cleane Kompositionen verdichten die Zubereitung — Geschwindigkeit, Frische und Professionalität im zeitgemäßen Kurzformat.",
+    equipment: "Blackmagic Pocket Cinema 6K",
+    software: "Adobe Premiere Pro, After Effects",
+    youtubeId: "https://youtube.com/shorts/VzReXujgjhk?feature=share",
+    thumb: "assets/img/aposto-restaurant.jpg",
   },
   {
     id: "axe-ad",
